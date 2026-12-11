@@ -1,10 +1,10 @@
 class Solution {
 public:
     int findPeakElement(vector<int>& nums) {
-       long long srt=0,end=nums.size()-1,mid,ans=-1;
+       int srt=0,end=nums.size()-1,mid,ans=-1;
        while(srt<=end)
        {
-           mid=srt+(end-srt)/2;
+           mid=e+(end-srt)/2;
            if(nums[mid]>nums[mid-1]&&nums[mid]>nums[mid+1])
               return mid;
             else if(nums[mid]>nums[mid-1]&&nums[mid]<nums[mid+1])
@@ -14,4 +14,4 @@ public:
        } 
        return mid;
     }
-};
+}; 
