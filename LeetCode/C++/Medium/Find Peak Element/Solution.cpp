@@ -1,7 +1,7 @@
 class Solution {
 public:
     int findPeakElement(vector<int>& nums) {
-       l srt=0,end=nums.size()-1,mid,ans=-1;
+       long long srt=0,end=nums.size()-1,mid,ans=-1;
        while(srt<=end)
        {
            mid=srt+(end-srt)/2;

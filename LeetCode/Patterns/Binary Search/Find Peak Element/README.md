@@ -1,6 +1,6 @@
 # 📝 Find Peak Element (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/find-peak-element/)
+🔗 [Problem Link](https://leetcode.com/problems/find-peak-element)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
