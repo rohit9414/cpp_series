@@ -7,11 +7,11 @@ public:
            mid=end+(srt-end)/2;
            if(nums[mid]>nums[mid-1]&&nums[mid]>nums[mid+1])
               return mid;
-            else if(nums[mid]>nums[m])
+            else if(nums[mid]>nums[0])
                srt=mid+1;
             else
                 end=mid-1;
        } 
-       return mid;
+       return ;
     }
 }; 
