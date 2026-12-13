@@ -12,6 +12,7 @@ everything doing well till now
 | ------- |
 | [0001-two-sum](https://github.com/rohit9414/cpp_series/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/rohit9414/cpp_series/tree/master/0018-4sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rohit9414/cpp_series/tree/master/0035-search-insert-position) |
@@ -103,6 +104,7 @@ everything doing well till now
 |  |
 | ------- |
 | [0018-4sum](https://github.com/rohit9414/cpp_series/tree/master/0018-4sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohit9414/cpp_series/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0141-linked-list-cycle](https://github.com/rohit9414/cpp_series/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rohit9414/cpp_series/tree/master/0142-linked-list-cycle-ii) |
