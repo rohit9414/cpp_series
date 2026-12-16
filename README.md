@@ -27,6 +27,7 @@ everything doing well till now
 | [0162-find-peak-element](https://github.com/rohit9414/cpp_series/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
 | [0239-sliding-window-maximum](https://github.com/rohit9414/cpp_series/tree/master/0239-sliding-window-maximum) |
+| [0283-move-zeroes](https://github.com/rohit9414/cpp_series/tree/master/0283-move-zeroes) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohit9414/cpp_series/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/rohit9414/cpp_series/tree/master/0867-transpose-matrix) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rohit9414/cpp_series/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -109,6 +110,7 @@ everything doing well till now
 | [0141-linked-list-cycle](https://github.com/rohit9414/cpp_series/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rohit9414/cpp_series/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/rohit9414/cpp_series/tree/master/0148-sort-list) |
+| [0283-move-zeroes](https://github.com/rohit9414/cpp_series/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rohit9414/cpp_series/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rohit9414/cpp_series/tree/master/0345-reverse-vowels-of-a-string) |
 | [0844-backspace-string-compare](https://github.com/rohit9414/cpp_series/tree/master/0844-backspace-string-compare) |
