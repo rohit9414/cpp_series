@@ -1,7 +1,7 @@
 class Solution {
 public:
     void moveZeroes(vector<int>& nums) {
-        int idx=nums.size()-1,j;
+        int idx=nums.size(),j;
         for(int i=0;i<nums.size();i++)
         {
             if(nums[i]==0)
