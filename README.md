@@ -19,6 +19,7 @@ everything doing well till now
 | [0046-permutations](https://github.com/rohit9414/cpp_series/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/rohit9414/cpp_series/tree/master/0047-permutations-ii) |
 | [0054-spiral-matrix](https://github.com/rohit9414/cpp_series/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/rohit9414/cpp_series/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/rohit9414/cpp_series/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/rohit9414/cpp_series/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rohit9414/cpp_series/tree/master/0084-largest-rectangle-in-histogram) |
@@ -58,6 +59,7 @@ everything doing well till now
 | [0002-add-two-numbers](https://github.com/rohit9414/cpp_series/tree/master/0002-add-two-numbers) |
 | [0012-integer-to-roman](https://github.com/rohit9414/cpp_series/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/rohit9414/cpp_series/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/rohit9414/cpp_series/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/rohit9414/cpp_series/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/rohit9414/cpp_series/tree/master/0070-climbing-stairs) |
 | [0415-add-strings](https://github.com/rohit9414/cpp_series/tree/master/0415-add-strings) |
