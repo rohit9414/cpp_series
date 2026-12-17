@@ -17,7 +17,7 @@ public:
            ans.push_back(1);
            if(i>-1)
            {
-            digits[i]=digits[i]+1;
+            ans.push_back(digits[i]+1);
             i--;
            }
            while(i>-1)
