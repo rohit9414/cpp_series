@@ -26,6 +26,7 @@ everything doing well till now
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rohit9414/cpp_series/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/rohit9414/cpp_series/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/rohit9414/cpp_series/tree/master/0283-move-zeroes) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohit9414/cpp_series/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -46,6 +47,7 @@ everything doing well till now
 | [0141-linked-list-cycle](https://github.com/rohit9414/cpp_series/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rohit9414/cpp_series/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
 | [0409-longest-palindrome](https://github.com/rohit9414/cpp_series/tree/master/0409-longest-palindrome) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rohit9414/cpp_series/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
@@ -92,6 +94,7 @@ everything doing well till now
 | [0047-permutations-ii](https://github.com/rohit9414/cpp_series/tree/master/0047-permutations-ii) |
 | [0148-sort-list](https://github.com/rohit9414/cpp_series/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
 | [2785-sort-vowels-in-a-string](https://github.com/rohit9414/cpp_series/tree/master/2785-sort-vowels-in-a-string) |
 ## Linked List
 |  |
