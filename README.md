@@ -29,6 +29,7 @@ everything doing well till now
 | [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/rohit9414/cpp_series/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/rohit9414/cpp_series/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/rohit9414/cpp_series/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohit9414/cpp_series/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/rohit9414/cpp_series/tree/master/0867-transpose-matrix) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rohit9414/cpp_series/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
@@ -48,6 +49,7 @@ everything doing well till now
 | [0142-linked-list-cycle-ii](https://github.com/rohit9414/cpp_series/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/rohit9414/cpp_series/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0409-longest-palindrome](https://github.com/rohit9414/cpp_series/tree/master/0409-longest-palindrome) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/rohit9414/cpp_series/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Math
@@ -95,6 +97,7 @@ everything doing well till now
 | [0148-sort-list](https://github.com/rohit9414/cpp_series/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/rohit9414/cpp_series/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2785-sort-vowels-in-a-string](https://github.com/rohit9414/cpp_series/tree/master/2785-sort-vowels-in-a-string) |
 ## Linked List
 |  |
@@ -116,6 +119,7 @@ everything doing well till now
 | [0283-move-zeroes](https://github.com/rohit9414/cpp_series/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/rohit9414/cpp_series/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rohit9414/cpp_series/tree/master/0345-reverse-vowels-of-a-string) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/rohit9414/cpp_series/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0844-backspace-string-compare](https://github.com/rohit9414/cpp_series/tree/master/0844-backspace-string-compare) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -298,6 +302,7 @@ everything doing well till now
 | [0074-search-a-2d-matrix](https://github.com/rohit9414/cpp_series/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rohit9414/cpp_series/tree/master/0162-find-peak-element) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/rohit9414/cpp_series/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohit9414/cpp_series/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohit9414/cpp_series/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1539-kth-missing-positive-number](https://github.com/rohit9414/cpp_series/tree/master/1539-kth-missing-positive-number) |
