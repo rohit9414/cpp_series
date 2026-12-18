@@ -19,7 +19,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Find Minimum in Rotated Sorted Array](./C++/Medium/153. Find Minimum in Rotated Sorted Array/)
 - [ ] Search in Rotated Sorted Array
 - [ ] 3Sum
-- [x] [Container With Most Water](./Java/Medium/11. Container With Most Water/)
+- [x] [Container With Most Water](./C++/Medium/11. Container With Most Water/)
 
 ### 📂 Binary
 - [ ] Sum of Two Integers
