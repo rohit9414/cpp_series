@@ -11,6 +11,7 @@ everything doing well till now
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/rohit9414/cpp_series/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/rohit9414/cpp_series/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/rohit9414/cpp_series/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0033-search-in-rotated-sorted-array) |
@@ -113,6 +114,7 @@ everything doing well till now
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/rohit9414/cpp_series/tree/master/0011-container-with-most-water) |
 | [0018-4sum](https://github.com/rohit9414/cpp_series/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohit9414/cpp_series/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -185,6 +187,7 @@ everything doing well till now
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/rohit9414/cpp_series/tree/master/0011-container-with-most-water) |
 | [0409-longest-palindrome](https://github.com/rohit9414/cpp_series/tree/master/0409-longest-palindrome) |
 | [0678-valid-parenthesis-string](https://github.com/rohit9414/cpp_series/tree/master/0678-valid-parenthesis-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rohit9414/cpp_series/tree/master/0921-minimum-add-to-make-parentheses-valid) |
