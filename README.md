@@ -38,6 +38,7 @@ everything doing well till now
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rohit9414/cpp_series/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohit9414/cpp_series/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1441-build-an-array-with-stack-operations](https://github.com/rohit9414/cpp_series/tree/master/1441-build-an-array-with-stack-operations) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohit9414/cpp_series/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1539-kth-missing-positive-number](https://github.com/rohit9414/cpp_series/tree/master/1539-kth-missing-positive-number) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/rohit9414/cpp_series/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2073-time-needed-to-buy-tickets](https://github.com/rohit9414/cpp_series/tree/master/2073-time-needed-to-buy-tickets) |
@@ -102,6 +103,7 @@ everything doing well till now
 | [0169-majority-element](https://github.com/rohit9414/cpp_series/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/rohit9414/cpp_series/tree/master/0217-contains-duplicate) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/rohit9414/cpp_series/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohit9414/cpp_series/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2785-sort-vowels-in-a-string](https://github.com/rohit9414/cpp_series/tree/master/2785-sort-vowels-in-a-string) |
 ## Linked List
 |  |
@@ -227,6 +229,7 @@ everything doing well till now
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/rohit9414/cpp_series/tree/master/0239-sliding-window-maximum) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rohit9414/cpp_series/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Monotonic Queue
 |  |
 | ------- |
