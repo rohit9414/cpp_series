@@ -8,8 +8,8 @@
 Array, Sorting, Heap (Priority Queue)
 
 ### 🚀 Performance
-- **Runtime:** 0 ms
-- **Memory:** 13.6 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
