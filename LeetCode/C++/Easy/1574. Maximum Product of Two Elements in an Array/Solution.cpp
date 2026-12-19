@@ -1,8 +1,21 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-        sort(nums.begin(),nums.end());
-        int n=nums.size();
-        return (nums[n-2]-1)*(nums[n-1]-1);
+        int first=0,second=0;
+        for(int i=0;i<nums.size();i++)
+        {
+            if(nums[i]>second)
+            {
+                if(nums[i]>first)
+                {
+                 second=first;   
+                first=nums[i];
+                }
+                else
+                second=nums[i];
+            }
+        }
+        return (first-1)*(second-1);
+       
     }
 };
