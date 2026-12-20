@@ -21,7 +21,7 @@ public:
                 else if(target>nums[mid] && target<=nums[nums.size()-1])
                     srt=mid+1;
                 else 
-                    end=mid-1;
+                    end=mid;
             }
         }
         return false;
