@@ -17,7 +17,7 @@
         return false;
                 if(target==nums[mid])
             {
-            if(nums[mid]>nums[nums.size()-1])
+            if(nums[mid]>=nums[nums.size()-1])
             mid=srt+(end-srt)/2;
         {
         while(srt<=end)
