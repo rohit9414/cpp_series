@@ -5,7 +5,7 @@ public:
         while(srt<=end)
         {
             mid=srt+(end-srt)/2;
-            if(nums[mid]>=nums[nums.size()-1])
+            if(nums[mid]>nums[nums.size()-1])
             {
                 if(target==nums[mid])
                     return true;
