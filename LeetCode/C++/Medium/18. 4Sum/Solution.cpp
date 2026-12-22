@@ -1,43 +1,36 @@
 class Solution {
 public:
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
-        int n = nums.size();
-
-        if(n < 4)
-         return {};
-        vector<vector<int> >ans;
+        vector<vector<int>>v;
         sort(nums.begin(),nums.end());
         for(int i=0;i<nums.size()-3;i++)
-        {   if(i > 0 && nums[i] == nums[i-1])
-                 continue;
+        {
+            if(i>0&&nums[i]==nums[i-1])//check
+             continue;
             for(int j=i+1;j<nums.size()-2;j++)
-            {  if (j > i + 1 && nums[j] == nums[j - 1])
-                    continue;
-              int first=j+1,second=nums.size()-1;
-              while(first<second)
-              { long long sum = (long long)nums[i] + nums[j]
-                                  + nums[first] + nums[second];
-                if(sum==target)
+            {
+                if(j>1&&nums[j]==nums[j-1])
+                continue;
+                int l=j+1,r=nums.size()-1;
+                while(l<r)//check
                 {
-                    ans.push_back({nums[i],nums[j],nums[first],nums[second]});
-                    first++;second--;
-                    while (first < second && nums[first] == nums[first - 1])
-                            first++;
-
-                    while (first < second && nums[second] == nums[second + 1])
-                            second--;
+                   long long sum=nums[i]+nums[j]+nums[l]+nums[r];//check
+                    if(sum==target)
+                    {
+                      v.push_back({nums[i],nums[j],nums[l],nums[r]});
+                      l++;r--;
+                      while(l<r&&nums[l]==nums[l-1])
+                      l++;
+                      while(l<r&&nums[r]==nums[r+1])
+                      r--;
+                    }
+                    else if(sum>target)
+                    r--;
+                    else
+                    l++;
                 }
-                else if(sum<target)
-                {
-                    first++;
-                }
-                else
-                {
-                    second--;
-                }
-              }
             }
         }
-        return ans;
+        return v;
     }
 };
