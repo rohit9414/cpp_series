@@ -17,6 +17,7 @@ everything doing well till now
 | [0033-search-in-rotated-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/rohit9414/cpp_series/tree/master/0035-search-insert-position) |
+| [0042-trapping-rain-water](https://github.com/rohit9414/cpp_series/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/rohit9414/cpp_series/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/rohit9414/cpp_series/tree/master/0047-permutations-ii) |
 | [0053-maximum-subarray](https://github.com/rohit9414/cpp_series/tree/master/0053-maximum-subarray) |
@@ -72,6 +73,7 @@ everything doing well till now
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rohit9414/cpp_series/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rohit9414/cpp_series/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rohit9414/cpp_series/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/rohit9414/cpp_series/tree/master/0509-fibonacci-number) |
@@ -124,6 +126,7 @@ everything doing well till now
 | [0018-4sum](https://github.com/rohit9414/cpp_series/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/rohit9414/cpp_series/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0042-trapping-rain-water](https://github.com/rohit9414/cpp_series/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/rohit9414/cpp_series/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rohit9414/cpp_series/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/rohit9414/cpp_series/tree/master/0148-sort-list) |
@@ -172,6 +175,7 @@ everything doing well till now
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rohit9414/cpp_series/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rohit9414/cpp_series/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rohit9414/cpp_series/tree/master/0084-largest-rectangle-in-histogram) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rohit9414/cpp_series/tree/master/0094-binary-tree-inorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/rohit9414/cpp_series/tree/master/0225-implement-stack-using-queues) |
@@ -207,6 +211,7 @@ everything doing well till now
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rohit9414/cpp_series/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rohit9414/cpp_series/tree/master/0084-largest-rectangle-in-histogram) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/rohit9414/cpp_series/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 ## Range Minimum/Maximum Query
