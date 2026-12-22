@@ -9,7 +9,7 @@ Array, Two Pointers, Sorting
 
 ### 🚀 Performance
 - **Runtime:** 49 ms
-- **Memory:** 29.1 MB
+- **Memory:** 29 MB
 
 ---
 
