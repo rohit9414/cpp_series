@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
         vector<vector<int>>v;
-        if(nums.size()<3)//check
+        if(nums.size()<4)//check
         return v;
         sort(nums.begin(),nums.end());
         for(int i=0;i<nums.size()-3;i++)
