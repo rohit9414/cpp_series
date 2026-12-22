@@ -7,10 +7,10 @@ public:
         {
            long long diff = (long long)nums[i+1] - nums[i];
 
-if (diff > 2 && diff > mx)
-{
-    mx = diff;
-}
+             if (diff > 2 && d)
+              {
+                   mx = diff;
+              }
         }
         return mx;
     }
