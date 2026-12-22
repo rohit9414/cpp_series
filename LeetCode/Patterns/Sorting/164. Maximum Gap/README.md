@@ -8,8 +8,8 @@
 Array, Sorting, Bucket Sort, Radix Sort, Pigeonhole Principle
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 48 ms
+- **Memory:** 85.6 MB
 
 ---
 
