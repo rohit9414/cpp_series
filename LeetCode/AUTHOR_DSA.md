@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 13 / 238 (5.5%)
+- **Completed:** 14 / 238 (5.9%)
 
 ---
 
@@ -109,7 +109,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Search in Rotated Sorted Array](./C++/Medium/33. Search in Rotated Sorted Array/)
 - [x] [Find First and Last Position of Element in Sorted Array](./C++/Medium/34. Find First and Last Position of Element in Sorted Array/)
 - [x] [Find Peak Element](./C++/Medium/162. Find Peak Element/)
-- [ ] Maximum Gap
+- [x] [Maximum Gap](./C++/Medium/Maximum Gap/)
 
 ### 📂 MODULE  3.7: SUBARRAY & PREFIX INTUITION
 - [x] [Maximum Subarray](./C++/Medium/Maximum Subarray/)
