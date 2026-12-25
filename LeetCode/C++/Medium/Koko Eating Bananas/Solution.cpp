@@ -23,7 +23,6 @@ public:
             {
                 srt=mid+1;
             }
-
         }
         return ans;
     }
