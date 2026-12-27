@@ -9,7 +9,7 @@ public:
              second=first;
              first=nums[i];
             }
-            if(nums[i]<first&&nums[i]>second)
+            if(nums[i]<first&&nums[i]>=second)
             {
             third=second;
             second=nums[i];
