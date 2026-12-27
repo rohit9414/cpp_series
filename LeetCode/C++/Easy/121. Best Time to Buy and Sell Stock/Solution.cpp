@@ -1,18 +1,32 @@
 class Solution {
 public:
     int maxProfit(vector<int>& nums) {
-        int i=0,j=nums.size()-1,ans=0;
-        while(i<j)
+        vector<int>prefix(nums.size());
+        prefix[0]=nums[0];
+        vector<int>suffix(nums.size());
+        suffix[nums.size()-1]=nums[nums.size()-1];
+
+        int ans=0;
+        for(int i=1;i<nums.size();i++)
         {
-            if(nums[i]>nums[j])
-            i++;
+            if(prefix[i-1]>nums[i])
+            prefix[i]=nums[i];
             else
-            {
-                if(ans<nums[j]-nums[i])
-                ans=nums[j]-nums[i];
-            j--;
-            }
+            prefix[i]=prefix[i-1];
+        }
+        for(int i=nums.size()-2;i>=0;i--)
+        {
+            if(nums[i]>suffix[i+1])
+            suffix[i]=nums[i];
+            else
+            suffix[i]=suffix[i+1];
+        }
+        for(int i=0;i<nums.size();i++)
+        {
+            if(ans<suffix[i]-prefix[i])
+            ans=suffix[i]-prefix[i];
         }
         return ans;
+
     }
 };
