@@ -1,7 +1,7 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        int first=INT_MIN,second=INT_MIN,third=INT_MIN;
+        int first=LLONG_MIN,second=LLONG_MIN,third=LLONG_MIN;
         for(int i=0;i<nums.size();i++)
         {
             if(nums[i]>first)
