@@ -15,7 +15,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Next Permutation
 - [x] [Maximum Subarray](./C++/Medium/Maximum Subarray/)
 - [ ] Sort Colors
-- [x] [Best Time to Buy and Sell Stock](./C++/Easy/121. Best Time to Buy and Sell Stock/)
+- [x] [Best Time to Buy and Sell Stock](./C++/Easy/Best Time to Buy and Sell Stock/)
 - [ ] Rotate Image
 - [ ] Merge Intervals
 - [ ] Find the Duplicate Number
