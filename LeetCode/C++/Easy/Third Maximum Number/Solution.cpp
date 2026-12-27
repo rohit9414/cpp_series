@@ -4,12 +4,12 @@ public:
         int first=INT_MIN,second=INT_MIN,third=INT_MIN;
         for(int i=0;i<nums.size();i++)
         {
-            if(nums[i]>=first)
+            if(nums[i]>first)
             {
              second=first;
              first=nums[i];
             }
-            if(nums[i]<first&&nums[i]>=second)
+            if(nums[i]<first&&nums[i]>second)
             {
             third=second;
             second=nums[i];
