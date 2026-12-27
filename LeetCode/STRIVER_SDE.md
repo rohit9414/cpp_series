@@ -13,7 +13,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Set Matrix Zeroes
 - [ ] Pascal's Triangle
 - [ ] Next Permutation
-- [x] [Maximum Subarray](./C++/Medium/Maximum Subarray/)
+- [x] [Maximum Subarray](./C++/Medium/53. Maximum Subarray/)
 - [ ] Sort Colors
 - [x] [Best Time to Buy and Sell Stock](./C++/Easy/121. Best Time to Buy and Sell Stock/)
 - [ ] Rotate Image

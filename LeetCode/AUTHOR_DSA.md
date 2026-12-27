@@ -112,7 +112,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [x] [Maximum Gap](./C++/Medium/164. Maximum Gap/)
 
 ### 📂 MODULE  3.7: SUBARRAY & PREFIX INTUITION
-- [x] [Maximum Subarray](./C++/Medium/Maximum Subarray/)
+- [x] [Maximum Subarray](./C++/Medium/53. Maximum Subarray/)
 - [ ] Find Pivot Index
 - [ ] Product of Array Except Self
 - [ ] Partition Array Into Three Parts With Equal Sum
@@ -150,7 +150,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Median of Two Sorted Arrays
 
 ### 📂 PART  2: SUBARRAYS, SUBSETS & KSUM This
-- [x] [Maximum Subarray](./C++/Medium/Maximum Subarray/)
+- [x] [Maximum Subarray](./C++/Medium/53. Maximum Subarray/)
 - [ ] Subarray Sums Divisible by K
 - [ ] Subsets
 - [x] [Two Sum](./C++/Easy/1. Two Sum/)
