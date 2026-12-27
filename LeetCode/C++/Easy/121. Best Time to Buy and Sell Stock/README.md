@@ -8,8 +8,8 @@
 Array, Dynamic Programming
 
 ### 🚀 Performance
-- **Runtime:** 8 ms
-- **Memory:** 104.9 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
