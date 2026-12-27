@@ -6,6 +6,7 @@ public:
         {
             if(nums[i]>first)
             {
+             third=second;
              second=first;
              first=nums[i];
             }
