@@ -28,6 +28,7 @@ everything doing well till now
 | [0078-subsets](https://github.com/rohit9414/cpp_series/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/rohit9414/cpp_series/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/rohit9414/cpp_series/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rohit9414/cpp_series/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/rohit9414/cpp_series/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/rohit9414/cpp_series/tree/master/0162-find-peak-element) |
 | [0164-maximum-gap](https://github.com/rohit9414/cpp_series/tree/master/0164-maximum-gap) |
@@ -77,6 +78,7 @@ everything doing well till now
 | [0042-trapping-rain-water](https://github.com/rohit9414/cpp_series/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rohit9414/cpp_series/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/rohit9414/cpp_series/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/rohit9414/cpp_series/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/rohit9414/cpp_series/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/rohit9414/cpp_series/tree/master/0678-valid-parenthesis-string) |
 ## Memoization
