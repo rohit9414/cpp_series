@@ -1,0 +1,27 @@
+class Solution {
+public:
+    int minSubArrayLen(int target, vector<int>& nums) {
+        int l=INT_MAX,i=0,j=1,sum=nums[i]+nums[j];
+        while(j<nums.size())
+        {
+            if(i<=j&&sum>=target)
+            {
+                if(l>j-i+1){
+                l=j-i+1;
+                }
+            sum=sum-nums[i];
+            i++;
+            }
+            else 
+            {
+                j++;
+                if(j<nums.size())
+                sum+=nums[j];
+            }
+        }
+        if(l!=INT_MAX)
+        return l;
+        else 
+        return 0;
+    }
+};
