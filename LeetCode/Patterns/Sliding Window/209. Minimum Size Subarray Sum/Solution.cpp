@@ -2,7 +2,7 @@ class Solution {
 public:
     int minSubArrayLen(int target, vector<int>& nums) {
         int l=INT_MAX,i=0,j=1,sum=nums[i]+nums[j];
-        if(nums.size<2)
+        if(nums.size()<2)
         return 0;
         while(j<nums.size())
         {
